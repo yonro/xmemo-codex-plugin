@@ -1,0 +1,44 @@
+{
+  "name": "xmemo-codex-plugin",
+  "version": "0.1.0",
+  "description": "XMemo memory infrastructure for Codex over hosted MCP.",
+  "author": {
+    "name": "Yonro",
+    "email": "support@xmemo.dev",
+    "url": "https://xmemo.dev"
+  },
+  "homepage": "https://xmemo.dev/product/mcp",
+  "repository": "https://github.com/yonro/xmemo-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "xmemo",
+    "codex",
+    "mcp",
+    "memory",
+    "developer-tools",
+    "ai-agents"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "XMemo for Codex",
+    "shortDescription": "Codex executes development. XMemo lets Codex remember the project.",
+    "longDescription": "XMemo for Codex connects Codex to XMemo's hosted MCP endpoint so Codex can recall project context, save engineering decisions, preserve handoff state, and use user-owned memory across AI tools. This package is prepared as a Codex plugin review candidate and does not include private XMemo service code or secrets.",
+    "developerName": "Yonro",
+    "category": "Productivity",
+    "capabilities": [
+      "MCP",
+      "Memory",
+      "Developer Tools"
+    ],
+    "websiteURL": "https://xmemo.dev/product/mcp",
+    "privacyPolicyURL": "https://xmemo.dev/legal/privacy",
+    "termsOfServiceURL": "https://xmemo.dev/legal/tos",
+    "defaultPrompt": [
+      "Recall XMemo context for this repo.",
+      "Save this Codex decision to XMemo.",
+      "Create an XMemo handoff snapshot."
+    ],
+    "brandColor": "#2563EB"
+  }
+}
