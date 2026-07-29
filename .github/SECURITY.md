@@ -2,13 +2,16 @@
 
 ## Boundary
 
-This repository is a public Codex plugin package. It does not include the private XMemo service implementation, production deployment scripts, database credentials, or internal logs.
+This repository is a public Codex plugin package. It does not include the
+private XMemo service implementation, production deployment scripts, database
+credentials, or internal logs.
 
 ## Authentication
 
 Codex authenticates to XMemo through a bearer token stored in `XMEMO_KEY`.
 
-The plugin manifest and MCP config reference the environment variable name only:
+The plugin manifest and MCP config reference the environment variable name
+only:
 
 ```json
 {
@@ -40,9 +43,10 @@ Use synthetic review data for demos.
 
 ## Reporting
 
-Security issues can be reported to:
+Report security issues privately to:
 
 ```text
 security@xmemo.dev
 ```
 
+Do not open a public issue for a suspected vulnerability.

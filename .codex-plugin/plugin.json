@@ -1,7 +1,7 @@
 {
   "name": "xmemo-codex-plugin",
   "version": "0.1.0",
-  "description": "XMemo memory infrastructure for Codex over hosted MCP.",
+  "description": "Durable, user-owned project memory for Codex over hosted MCP.",
   "author": {
     "name": "Yonro",
     "email": "support@xmemo.dev",
@@ -22,8 +22,8 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "XMemo for Codex",
-    "shortDescription": "Codex executes development. XMemo lets Codex remember the project.",
-    "longDescription": "XMemo for Codex connects Codex to XMemo's hosted MCP endpoint so Codex can recall project context, save engineering decisions, preserve handoff state, and use user-owned memory across AI tools. This package is prepared as a Codex plugin review candidate and does not include private XMemo service code or secrets.",
+    "shortDescription": "Durable memory for Codex",
+    "longDescription": "Recall focused project context before implementation, preserve engineering decisions during work, and save clear handoff state when a task ends. XMemo keeps memory user-owned and attributable across Codex and other connected AI tools.",
     "developerName": "Yonro",
     "category": "Productivity",
     "capabilities": [
@@ -32,6 +32,7 @@
       "Developer Tools"
     ],
     "websiteURL": "https://xmemo.dev/product/mcp",
+    "supportURL": "https://xmemo.dev/support",
     "privacyPolicyURL": "https://xmemo.dev/legal/privacy",
     "termsOfServiceURL": "https://xmemo.dev/legal/tos",
     "defaultPrompt": [
@@ -39,6 +40,8 @@
       "Save this Codex decision to XMemo.",
       "Create an XMemo handoff snapshot."
     ],
-    "brandColor": "#2563EB"
+    "brandColor": "#7C3AED",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
   }
 }

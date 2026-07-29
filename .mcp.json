@@ -1,14 +1,12 @@
 {
-  "mcpServers": {
-    "XMemo": {
-      "url": "https://xmemo.dev/mcp",
-      "bearer_token_env_var": "XMEMO_KEY",
-      "http_headers": {
-        "X-Memory-OS-Agent-ID": "codex"
-      },
-      "env_http_headers": {
-        "X-Memory-OS-Agent-Instance-ID": "XMEMO_AGENT_INSTANCE_ID"
-      }
+  "XMemo": {
+    "url": "https://xmemo.dev/mcp",
+    "bearer_token_env_var": "XMEMO_KEY",
+    "http_headers": {
+      "X-Memory-OS-Agent-ID": "codex"
+    },
+    "env_http_headers": {
+      "X-Memory-OS-Agent-Instance-ID": "XMEMO_AGENT_INSTANCE_ID"
     }
   }
 }

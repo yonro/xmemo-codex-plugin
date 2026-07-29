@@ -34,9 +34,14 @@ env_http_headers = { "X-Memory-OS-Agent-Instance-ID" = "XMEMO_AGENT_INSTANCE_ID"
 Prefer the XMemo CLI setup helper when available:
 
 ```powershell
-npx @xmemo/client mcp add codex --write
+npm install --global @xmemo/client
+xmemo login
+xmemo mcp add codex --write
 xmemo smoke --client codex
 ```
+
+For a one-off invocation without a global install, use
+`npx --yes --package @xmemo/client xmemo <command>`.
 
 ## Memory Workflow
 
@@ -65,4 +70,3 @@ At handoff:
 - Keep recall scoped to the user's request.
 - Do not claim Codex official plugin approval until an official review has accepted this package.
 - Use synthetic memory data for review demos and screenshots.
-

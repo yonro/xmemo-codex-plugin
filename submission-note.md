@@ -26,7 +26,20 @@ Use synthetic reviewer data only.
 6. Ask Codex to recall that decision in a new task.
 7. Revoke or unset credentials and confirm Codex shows an auth-required state without exposing secrets.
 
+## Test Materials
+
+- Five positive workflow prompts and three negative/boundary prompts are
+  maintained in `examples/review-prompts.md`.
+- The package validator runs with
+  `python scripts/validate-package.py`.
+- Connection diagnostics run with
+  `pwsh -File scripts/xmemo-codex-doctor.ps1`.
+- The MCP-depth client smoke test runs with
+  `xmemo smoke --client codex`.
+
+This plugin has no custom UI. Screenshots are therefore omitted from manifest
+metadata in accordance with the current no-UI submission guidance.
+
 ## Claims
 
 This repository is prepared for Codex plugin review. It does not claim official Codex marketplace approval until an official review accepts it.
-
